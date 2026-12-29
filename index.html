@@ -666,6 +666,8 @@
       }
       .tab-btn { flex: 0 0 auto; }
     }
+    /* mixed Arabic/Latin headings: balanced wrapping, no stranded conjunction */
+    h1, h2, h3 { text-wrap: balance; }
   </style>
 </head>
 <body>
@@ -724,7 +726,7 @@
               <span data-ar="أحمد عامر —" data-en="Ahmed Amer —">أحمد عامر —</span><br />
               <span class="gradient-text" data-ar="مستشار أودو وظيفي ومحاسب أول" data-en="Odoo Functional Consultant & Senior Accountant">مستشار أودو وظيفي ومحاسب أول</span>
             </h1>
-            <p class="hero-lead" data-ar="خبرة عملية 5 سنوات تجمع بين المحاسبة والمراجعة الداخلية وتنفيذ نظام Odoo لأكثر من 15 مشروعاً صناعياً وتجارياً وخدمياً في مصر والسعودية. أغطي كل موديول من زاوية الـ Implementor والـ End-⁠User معاً لضمان قيود سليمة وتكاليف دقيقة ومخزون مطابق للواقع." data-en="5 years of hands-on accounting, internal audit, and Odoo implementation across 15+ industrial, commercial, and service projects in Egypt & KSA. Delivering full dual-perspective mastery — Implementor & End-⁠User — for accurate entries, true costing, and reconciled inventory.">خبرة عملية 5 سنوات تجمع بين المحاسبة والمراجعة الداخلية وتنفيذ نظام Odoo لأكثر من 15 مشروعاً صناعياً وتجارياً وخدمياً في مصر والسعودية. أغطي كل موديول من زاوية الـ Implementor والـ End-⁠User معاً لضمان قيود سليمة وتكاليف دقيقة ومخزون مطابق للواقع.</p>
+            <p class="hero-lead" data-ar="خبرة عملية 5 سنوات تجمع بين المحاسبة والمراجعة الداخلية وتنفيذ نظام Odoo لأكثر من 15 مشروعاً صناعياً وتجارياً وخدمياً في مصر والسعودية. أغطي كل موديول من زاوية الـ Implementor والـ End-⁠User معاً لضمان قيود سليمة وتكاليف دقيقة ومخزون مطابق للواقع." data-en="5 years of hands-on accounting, internal audit, and Odoo implementation across 15+ industrial, commercial, and service projects in Egypt & KSA. Delivering full dual-perspective mastery — Implementor & End-⁠User — for accurate entries, true costing, and reconciled inventory.">خبرة عملية 5 سنوات تجمع بين المحاسبة والمراجعة الداخلية وتنفيذ نظام Odoo لأكثر من 15 مشروعاً صناعياً وتجارياً وخدمياً في مصر والسعودية. أغطي كل موديول من زاوية الـ Implementor والـ End-⁠User معاً لضمان قيود سليمة وتكاليف دقيقة ومخزون مطابق للواقع.</p>
             <div class="version-strip">
               <span style="font-size:.82rem;font-weight:800;color:var(--text-dim)" data-ar="الإصدارات المدعومة:" data-en="Supported Versions:">الإصدارات المدعومة:</span>
               <span class="ver-pill">Odoo v16</span>
@@ -782,16 +784,16 @@
       <div class="container">
         <div class="section-head">
           <span class="eyebrow" data-ar="القيمة المزدوجة على كل موديول" data-en="Dual-Perspective Mastery">القيمة المزدوجة على كل موديول</span>
-          <h2 data-ar="مصفوفة موديولات Odoo: كـ Implementor و End-⁠User" data-en="Odoo Module Matrix: Implementor × End-⁠User">مصفوفة موديولات Odoo: كـ Implementor و End-⁠User</h2>
-          <p data-ar="اختار أي موديول وشوف بالتفصيل إزاي بأسسه كـ Implementor، وإزاي بشغّله وأراجعه يومياً كـ End-⁠User ومحاسب، مع أحدث مزايا Odoo v20." data-en="Pick any module to inspect how I architect & configure it as an Implementor, and how I operate & audit it daily as an End-⁠User — including Odoo v20 highlights.">اختار أي موديول وشوف بالتفصيل إزاي بأسسه كـ Implementor، وإزاي بشغّله وأراجعه يومياً كـ End-⁠User ومحاسب، مع أحدث مزايا Odoo v20.</p>
+          <h2 data-ar="مصفوفة موديولات Odoo: كـ Implementor و End-⁠User" data-en="Odoo Module Matrix: Implementor × End-⁠User">مصفوفة موديولات Odoo: كـ Implementor و End-⁠User</h2>
+          <p data-ar="اختار أي موديول وشوف بالتفصيل إزاي بأسسه كـ Implementor، وإزاي بشغّله وأراجعه يومياً كـ End-⁠User ومحاسب، مع أحدث مزايا Odoo v20." data-en="Pick any module to inspect how I architect & configure it as an Implementor, and how I operate & audit it daily as an End-⁠User — including Odoo v20 highlights.">اختار أي موديول وشوف بالتفصيل إزاي بأسسه كـ Implementor، وإزاي بشغّله وأراجعه يومياً كـ End-⁠User ومحاسب، مع أحدث مزايا Odoo v20.</p>
         </div>
 
         <div class="module-tabs" id="moduleTabs"></div>
         <div class="persp-wrap">
           <div class="persp-switch">
             <button class="persp-btn active" data-p="both" onclick="setPerspective('both')" data-ar="النظرتين معاً" data-en="Dual Lens">النظرتين معاً</button>
-            <button class="persp-btn" data-p="impl" onclick="setPerspective('impl')" data-ar="🛠️ كـ Implementor" data-en="🛠️ As Implementor">🛠️ كـ Implementor</button>
-            <button class="persp-btn" data-p="user" onclick="setPerspective('user')" data-ar="👤 كـ End-⁠User" data-en="👤 As End-⁠User">👤 كـ End-⁠User</button>
+            <button class="persp-btn" data-p="impl" onclick="setPerspective('impl')" data-ar="🛠️ كـ Implementor" data-en="🛠️ As Implementor">🛠️ كـ Implementor</button>
+            <button class="persp-btn" data-p="user" onclick="setPerspective('user')" data-ar="👤 كـ End-⁠User" data-en="👤 As End-⁠User">👤 كـ End-⁠User</button>
           </div>
         </div>
 
@@ -1061,7 +1063,7 @@
           'تصميم شجرة الحسابات (COA) واليوميات وربط حسابات المبيعات والمشتريات والمخازن والتصنيع آلياً.',
           'تهيئة الضرائب، الأصول الثابتة ونماذج الإهلاك، المقدمات والمستحقات، وحسابات العُهد والشيكات تحت التحصيل.',
           'ضبط مراكز التكلفة والتوزيع التحليلي وصلاحيات الاعتماد لمنع الترحيل الخاطئ.',
-          'اختبار دورة القيد الكاملة (UAT) قبل الـ Go-Live وتنفيذ الأرصدة الافتتاحية المطابقة.'
+          'اختبار دورة القيد الكاملة (UAT) قبل الـ Go-Live وتنفيذ الأرصدة الافتتاحية المطابقة.'
         ],
         implEn: [
           'Architect Chart of Accounts, journals, and automated valuation links across Sales, Purchase, Stock & MRP.',
@@ -1091,7 +1093,7 @@
           'بناء قوائم المواد (BOMs) متعددة المستويات للخامات والتعبئة والتغليف والمنتجات الوسيطة والتامة.',
           'تهيئة أوامر التصنيع (MO)، مراحل الإنتاج ومراكز العمل، ونقاط الهالك والفاقد (Scrap/Waste).',
           'ربط توزيع التكاليف المباشرة وغير المباشرة (عمالة، كهرباء، صيانة) بتكلفة المنتج التام.',
-          'تصميم دورة صرف الخامات واستلام المنتج التام لضمان عدم تضخم حساب الـ WIP.'
+          'تصميم دورة صرف الخامات واستلام المنتج التام لضمان عدم تضخم حساب الـ WIP.'
         ],
         implEn: [
           'Build multi-level BOMs covering raw materials, packaging, semi-finished & finished goods.',
@@ -1100,7 +1102,7 @@
           'Align material issue and finished-goods receipt workflows to keep WIP cleanly reconciled.'
         ],
         userAr: [
-          'إصدار ومتابعة أوامر التشغيل اليومية ومقارنة الاستهلاك الفعلي بالمعياري في الـ BOM.',
+          'إصدار ومتابعة أوامر التشغيل اليومية ومقارنة الاستهلاك الفعلي بالمعياري في الـ BOM.',
           'تسجيل الفاقد والهالك وتحليل فروقات الإنتاج وتأثيرها على تكلفة الوحدة وهامش الربح.',
           'مراجعة قيود التصنيع والتأكد من إغلاق الأوامر المفتوحة قبل التقفيل الشهري.',
           'التنسيق اليومي مع مهندسي الإنتاج وأمناء المخازن لضبط الأرصدة الحية.'
@@ -1119,7 +1121,7 @@
         id: 'inventory', icon: '📦', ar: 'المخازن والجرد', en: 'Inventory & Warehouse',
         implAr: [
           'هيكلة المخازن والمواقع (خامات، تعبئة، تام، هالك، مرتجعات، فروع) وقواعد التوجيه الآلي.',
-          'تفعيل التتبع بالـ Lot/Serial وتواريخ الصلاحية (FEFO) ووحدات القياس المتعددة (طن/كجم/قطعة).',
+          'تفعيل التتبع بالـ Lot/Serial وتواريخ الصلاحية (FEFO) ووحدات القياس المتعددة (طن/كجم/قطعة).',
           'ضبط طرق تقييم المخزون (AVCO / FIFO) والجرد المستمر المربوط مباشرة بالمحاسبة.',
           'تجهيز نقاط إعادة الطلب (Reordering Rules) والتحويلات بين الفروع والمصانع.'
         ],
@@ -1179,10 +1181,10 @@
         descEn: 'Manages the customer journey from lead to quotation and sales order.',
         implAr: [
           'جمع متطلبات فريق المبيعات وتحليل دورة البيع (Gap Analysis).',
-          'إعداد Sales Teams ومراحل الـ Pipeline والـ Tags والأنشطة.',
-          'إعداد قواعد توزيع الـ Leads والـ Lead Scoring وصلاحيات المستخدمين.',
+          'إعداد Sales Teams ومراحل الـ Pipeline والـ Tags والأنشطة.',
+          'إعداد قواعد توزيع الـ Leads والـ Lead Scoring وصلاحيات المستخدمين.',
           'ربط CRM مع Sales والإيميل ونماذج الموقع.',
-          'استيراد بيانات العملاء، وتدريب المستخدمين، والدعم بعد الـ Go-Live.',
+          'استيراد بيانات العملاء، وتدريب المستخدمين، والدعم بعد الـ Go-Live.',
         ],
         implEn: [
           'Gathered sales team requirements and performed gap analysis on the sales cycle.',
@@ -1192,10 +1194,10 @@
           'Imported customer data, trained users and provided post go-live support.',
         ],
         userAr: [
-          'تسجيل ومتابعة الـ Leads والـ Opportunities على الـ Pipeline وتحريكها بين المراحل.',
+          'تسجيل ومتابعة الـ Leads والـ Opportunities على الـ Pipeline وتحريكها بين المراحل.',
           'جدولة الأنشطة (مكالمات، اجتماعات، إيميلات) ومتابعة المتأخر منها.',
           'إنشاء عروض الأسعار من الفرصة وتسجيل أسباب خسارة الفرص (Lost Reasons).',
-          'استخدام تقارير الـ Pipeline لمتابعة المبيعات المتوقعة وأداء الفريق.',
+          'استخدام تقارير الـ Pipeline لمتابعة المبيعات المتوقعة وأداء الفريق.',
         ],
         userEn: [
           'Recorded and followed up leads and opportunities, moving them through the pipeline stages.',
@@ -1209,9 +1211,9 @@
         descAr: 'موديول نقاط البيع للمحلات والمطاعم، ومربوط بالمخزون والحسابات.',
         descEn: 'Point of sale for shops and restaurants, connected to inventory and accounting.',
         implAr: [
-          'إعداد نقاط البيع وطرق الدفع والـ Journals.',
+          'إعداد نقاط البيع وطرق الدفع والـ Journals.',
           'تجهيز المنتجات وفئاتها والباركود وقوائم الأسعار والعروض.',
-          'ربط POS مع Inventory وAccounting ومراجعة القيود الناتجة عن الـ Sessions.',
+          'ربط POS مع Inventory وAccounting ومراجعة القيود الناتجة عن الـ Sessions.',
           'تظبيط الأجهزة (طابعة الإيصالات، قارئ الباركود، درج النقدية) وصلاحيات الكاشير.',
           'اختبار دورة البيع والمرتجع، وتدريب الكاشيرات، والدعم وقت الإطلاق.',
         ],
@@ -1223,7 +1225,7 @@
           'Tested sales and return flows, trained cashiers and supported go-live.',
         ],
         userAr: [
-          'فتح وقفل الـ Session ومطابقة النقدية في الدرج.',
+          'فتح وقفل الـ Session ومطابقة النقدية في الدرج.',
           'تسجيل المبيعات بطرق دفع مختلفة (كاش، فيزا، دفع مقسم).',
           'تنفيذ المرتجعات وتطبيق الخصومات وإصدار الفواتير للعملاء.',
           'مراجعة تقارير المبيعات اليومية حسب المنتج والكاشير وطريقة الدفع.',
@@ -1460,7 +1462,7 @@
         modules: ['accounting', 'inventory', 'sales', 'purchase', 'expenses'],
         painAr: ['عدم تطابق رصيد المعرض مع المخزن الرئيسي', 'حسابات عملاء وموردين متعددة العملات (مصر/السعودية)', 'ضعف تقارير الأصناف الأكثر ربحاً وراكداً'],
         painEn: ['Showroom vs. central warehouse mismatch', 'Multi-currency EG/KSA accounting complexity', 'Limited fast/slow-mover visibility'],
-        implAr: ['تهيئة مخازن المعارض والـ Online مع التحويلات الآلية', 'ضبط العملات والضرائب المحلية (مصر ETA / السعودية ZATCA)', 'لوحة متابعة مبيعات وفئات الأصناف وهوامش الربح'],
+        implAr: ['تهيئة مخازن المعارض والـ Online مع التحويلات الآلية', 'ضبط العملات والضرائب المحلية (مصر ETA / السعودية ZATCA)', 'لوحة متابعة مبيعات وفئات الأصناف وهوامش الربح'],
         implEn: ['Showroom + central depot transfer flows', 'Multi-currency & local tax readiness', 'Category margin & stock turnover dashboards'],
         userAr: ['مطابقة مبيعات المعرض والخزينة والبنك يومياً', 'تسويات الموردين ومراجعة أعمار الديون والأرصدة'],
         userEn: ['Daily showroom cash/bank reconciliation', 'Vendor settlements & aging reviews'],
@@ -1492,7 +1494,7 @@
         implEn: ['Central store to bar/kitchen consumption tracking', 'Daily shift cash/bank/petty-cash controls', 'Menu-item cost & gross profit reporting'],
         userAr: ['جرد سريع يومي/أسبوعي للخامات الحساسة (بن، حليب، صوصات)', 'تسوية فواتير الموردين وتحليل الهالك والضيافة'],
         userEn: ['Frequent counts on high-value perishables', 'Supplier bill matching & comp/waste audits'],
-        impactAr: 'تحكم فعلي في نسبة الـ Food Cost وزيادة صافي ربح الفرع.', impactEn: 'Controlled Food Cost % and sharper branch margins.'
+        impactAr: 'تحكم فعلي في نسبة الـ Food Cost وزيادة صافي ربح الفرع.', impactEn: 'Controlled Food Cost % and sharper branch margins.'
       },
       {
         id: 'com-agritrade', type: 'commercial', proven: true, provenName: 'Atlant', icon: '🌾',
@@ -1539,7 +1541,7 @@
       {
         id: 'com-electronics', type: 'commercial', proven: false, icon: '📱',
         ar: 'الإلكترونيات والموبايلات وأجهزة IT', en: 'Electronics, Mobile & IT Retail',
-        descAr: 'تتبع إلزامي بالـ IMEI / Serial Number، فواتير الضمان والتقسيط، ومتابعة الفروع.',
+        descAr: 'تتبع إلزامي بالـ IMEI / Serial Number، فواتير الضمان والتقسيط، ومتابعة الفروع.',
         descEn: 'Mandatory IMEI/Serial tracking, warranty/RMA loops & installment receivables.',
         modules: ['accounting', 'inventory', 'sales', 'purchase', 'expenses'],
         painAr: ['ضياع أرقام السيريال عند البيع أو الاستبدال والضمان', 'متابعة معقدة لدفعات التقسيط وشركات التمويل', 'خلط مبيعات الإكسسوارات بالهواتف والربحية'],
@@ -1572,7 +1574,7 @@
         modules: ['accounting', 'inventory', 'sales', 'purchase', 'expenses'],
         painAr: ['عدم تطابق مخزون المحل مع الموقع والصفحات', 'ضياع فلوس التحصيل ومصاريف المرتجعات عند شركات الشحن', 'عدم احتساب تكلفة الإعلانات والمرتجع في صافي الربح'],
         painEn: ['Store vs. online inventory overselling', 'Unreconciled courier COD & return fees', 'Ad-spend & returns distorting true profit'],
-        implAr: ['Product Variants للمقاس واللون مع نقاط بيع موحدة', 'ربط مسار شركات الشحن وحساب عهدة الـ COD والمرتجعات', 'تحميل تكلفة الإعلانات والتغليف على مراكز التكلفة'],
+        implAr: ['Product Variants للمقاس واللون مع نقاط بيع موحدة', 'ربط مسار شركات الشحن وحساب عهدة الـ COD والمرتجعات', 'تحميل تكلفة الإعلانات والتغليف على مراكز التكلفة'],
         implEn: ['Color/Size matrix synced across POS & web', 'Courier COD receivable & return-fee workflows', 'Ad-spend & packaging analytic tracking'],
         userAr: ['تسوية كشوف شركات الشحن الأسبوعية ومرتجعات العملاء', 'متابعة صافي الربح بعد الإعلانات والشحن والخصومات'],
         userEn: ['Weekly courier statement & return audits', 'Net profit tracking after ads, shipping & promos'],
@@ -1590,9 +1592,9 @@
         { ar: 'التحصيل / السداد', en: 'Treasury & Bank', opAr: 'تحصيل أو دفع نقدي أو بنكي أو شيكات مع تسوية حسابات العملاء والموردين.', opEn: 'Register cash, bank or cheque payments reconciling AR/AP ledgers.', auAr: 'مطابقة كشف البنك اليومية والشيكات تحت التحصيل ومراقبة أعمار الديون (وفي v20: قيود البنك من حركات بنكية فقط).', auEn: 'Daily bank & cheque reconciliation + aging control (v20 enforces strict bank-transaction consistency).' }
       ],
       industrial: [
-        { ar: 'تخطيط وقائمة BOM', en: 'BOM & Planning', opAr: 'تحديد وصفة التصنيع (خامات + تعبئة) ومراحل الإنتاج ومعدل الهالك المعياري.', opEn: 'Define recipe/assembly BOM (raw + packaging), work centers & standard scrap rate.', auAr: 'مراجعة التكلفة المعيارية للـ BOM وتحديث أسعار الخامات لمنع تسعير خاسر.', auEn: 'Audit standard BOM cost against latest raw prices before floor release.' },
+        { ar: 'تخطيط وقائمة BOM', en: 'BOM & Planning', opAr: 'تحديد وصفة التصنيع (خامات + تعبئة) ومراحل الإنتاج ومعدل الهالك المعياري.', opEn: 'Define recipe/assembly BOM (raw + packaging), work centers & standard scrap rate.', auAr: 'مراجعة التكلفة المعيارية للـ BOM وتحديث أسعار الخامات لمنع تسعير خاسر.', auEn: 'Audit standard BOM cost against latest raw prices before floor release.' },
         { ar: 'أمر التصنيع (MO)', en: 'Manufacturing Order', opAr: 'فتح أمر التشغيل وتخصيص الكميات والورديات ومراكز العمل المطلوبة.', opEn: 'Open MO reserving materials, shifts & assigned work centers.', auAr: 'تتبع الأوامر المفتوحة وتجنب تراكم رصيد تشغيل تحت التنفيذ (WIP) غير مقفول.', auEn: 'Control open MOs so WIP never bloats past monthly close.' },
-        { ar: 'صرف الخامات', en: 'Raw Consumption', opAr: 'تحويل الخامات ومواد التعبئة من المخزن الرئيسي لموقع الإنتاج بالـ Lot الفعلي.', opEn: 'Transfer raw & packaging materials to production floor by actual Lot.', auAr: 'مقارنة المنصرف الفعلي بالمعياري ورصد أي عجز أو انحراف فوراً.', auEn: 'Compare actual vs. standard issue flagging variances instantly.' },
+        { ar: 'صرف الخامات', en: 'Raw Consumption', opAr: 'تحويل الخامات ومواد التعبئة من المخزن الرئيسي لموقع الإنتاج بالـ Lot الفعلي.', opEn: 'Transfer raw & packaging materials to production floor by actual Lot.', auAr: 'مقارنة المنصرف الفعلي بالمعياري ورصد أي عجز أو انحراف فوراً.', auEn: 'Compare actual vs. standard issue flagging variances instantly.' },
         { ar: 'تسجيل الهالك والتكلفة', en: 'Waste & Overhead', opAr: 'تسجيل الفاقد والرايش أو التالف وتحميل التكاليف غير المباشرة (عمالة/طاقة/إهلاك).', opEn: 'Record scrap/regrind & allocate direct/indirect overheads to production.', auAr: 'احتساب تكلفة الوحدة الحقيقية قبل إدخالها لمخزن التام حتى لا يتضخم الربح صورياً.', auEn: 'Ensure exact unit cost capitalization preventing overstated margins.' },
         { ar: 'استلام التام والتقفيل', en: 'Finished & Closing', opAr: 'استلام المنتج التام برقم تشغيلة وصلاحية وتوفيره فوراً للمبيعات والشحن.', opEn: 'Receive finished goods with batch/expiry ready for dispatch.', auAr: 'مراجعة قيود التصنيع والتقفيل الشهري مع المدير المالي لاستخراج P&L والميزانية.', auEn: 'Audit MO journal entries at month-end for reliable P&L & Balance Sheet.' }
       ]
@@ -1612,7 +1614,7 @@
     ];
 
     const ENGAGE_MODELS = [
-      { id: 'impl', icon: '🚀', ar: 'تنفيذ متكامل End-to-End', en: 'End-to-End Implementation', dAr: 'من تحليل المتطلبات وتصميم الدورة، للإعداد واختبار القيود وتدريب الفريق حتى الـ Go-Live.', dEn: 'From requirements & gap analysis to configuration, UAT, training & Go-Live.' },
+      { id: 'impl', icon: '🚀', ar: 'تنفيذ متكامل End-to-End', en: 'End-to-End Implementation', dAr: 'من تحليل المتطلبات وتصميم الدورة، للإعداد واختبار القيود وتدريب الفريق حتى الـ Go-Live.', dEn: 'From requirements & gap analysis to configuration, UAT, training & Go-Live.' },
       { id: 'audit', icon: '🔍', ar: 'إنقاذ ومراجعة وتصحيح نظام', en: 'Rescue, Audit & Reconciliation', dAr: 'تصفية فروقات المخزون والتكاليف والقيود المعلقة وإعادة ضبط ميزان المراجعة.', dEn: 'Fix stock variances, costing bugs, blocked entries & restore a clean trial balance.' },
       { id: 'retainer', icon: '📅', ar: 'دعم ما بعد التشغيل والتقفيل', en: 'Post-Go-Live & Monthly Close', dAr: 'مرافقة شهرية لحل مشاكل الفريق ومراجعة اليوميات ودعم التقفيل الشهري والسنوي.', dEn: 'Ongoing support for blocked moves, daily reviews & monthly/annual closing.' },
       { id: 'train', icon: '🎓', ar: 'تدريب عملي لفرق العمل', en: 'Role-Based Team Training', dAr: 'تدريب المحاسبين وأمناء المخازن ومسؤولي المبيعات والتصنيع على سيناريوهات واقعية.', dEn: 'Hands-on training for accountants, storekeepers, sales & production teams.' }
@@ -1620,7 +1622,7 @@
 
     const TIMELINE = [
       { tAr: 'ECC (مستحضرات تجميل) — محاسب أول (Senior Accountant)', tEn: 'ECC (Cosmetics) — Senior Accountant', d: '2024 – Present', pAr: 'حسابات عامة، أصول ثابتة، تسويات عُهد، مقدمات ومستحقات، عملاء وموردين ومخزون وتكاليف، مراجعة يومية للخزينة والبنوك والشيكات تحت التحصيل، وتقفيل شهري وسنوي مع CFO.', pEn: 'General accounts, fixed assets, custody, accruals/prepayments, AR/AP, inventory & costing; daily treasury/bank/cheque review; monthly & annual closing with CFO.' },
-      { tAr: 'Chusco / Shasco (أغذية) — محاسب ومراقب مخزون وإنتاج', tEn: 'Chusco / Shasco (Food) — Accountant, Inventory & Production Controller', d: '2023 – 2024', pAr: 'حسابات العملاء والموردين والخزينة والبنك، رقابة حركات وأرصدة المخزون، ومراجعة قيود التصنيع وقوائم الـ BOM.', pEn: 'AR/AP, treasury & bank, stock movement/balance control, manufacturing entries & BOM reviews.' },
+      { tAr: 'Chusco / Shasco (أغذية) — محاسب ومراقب مخزون وإنتاج', tEn: 'Chusco / Shasco (Food) — Accountant, Inventory & Production Controller', d: '2023 – 2024', pAr: 'حسابات العملاء والموردين والخزينة والبنك، رقابة حركات وأرصدة المخزون، ومراجعة قيود التصنيع وقوائم الـ BOM.', pEn: 'AR/AP, treasury & bank, stock movement/balance control, manufacturing entries & BOM reviews.' },
       { tAr: 'Atlant (أسمدة ومبيدات) — محاسب ومراقب مخزون', tEn: 'Atlant (Fertilizers & Pesticides) — Accountant & Inventory Controller', d: '2021 – 2023', pAr: 'حسابات عملاء وموردين وتحصيلات ومدفوعات، جرد ومراقبة مخزون، مبيعات ومشتريات وعمولات مناديب ورواتب.', pEn: 'AR/AP, collections/payments, inventory counts, sales/purchases, rep commissions & payroll.' },
       { tAr: 'بكالوريوس التجارة (شعبة لغة إنجليزية) — جامعة كفر الشيخ', tEn: 'B.Com (English Section) — Kafr El Sheikh University', d: '2022', pAr: 'التقدير: جيد جداً مع مرتبة الشرف (Very Good with Honors).', pEn: 'Grade: Very Good with Honors.' }
     ];
@@ -1723,12 +1725,12 @@
         <div class="${gridClass}">
           ${showImpl ? `
             <div class="persp-card impl">
-              <h4>🛠️ ${lang === 'ar' ? 'كـ Implementor (إعداد وتنفيذ النظام)' : 'As Implementor (Architecture & Setup)'}</h4>
+              <h4>🛠️ ${lang === 'ar' ? 'كـ Implementor (إعداد وتنفيذ النظام)' : 'As Implementor (Architecture & Setup)'}</h4>
               <ul class="check-list">${(lang === 'ar' ? m.implAr : m.implEn).map(i => `<li>${i}</li>`).join('')}</ul>
             </div>` : ''}
           ${showUser ? `
             <div class="persp-card user">
-              <h4>👤 ${lang === 'ar' ? 'كـ End-⁠User (تشغيل ومراجعة يومية)' : 'As End-⁠User (Daily Ops & Audit)'}</h4>
+              <h4>👤 ${lang === 'ar' ? 'كـ End-⁠User (تشغيل ومراجعة يومية)' : 'As End-⁠User (Daily Ops & Audit)'}</h4>
               <ul class="check-list">${(lang === 'ar' ? m.userAr : m.userEn).map(i => `<li>${i}</li>`).join('')}</ul>
             </div>` : ''}
         </div>
@@ -1798,12 +1800,12 @@
             <ul class="check-list">${(lang === 'ar' ? s.painAr : s.painEn).map(x => `<li>${x}</li>`).join('')}</ul>
           </div>
           <div class="modal-box">
-            <h4>🛠️ ${lang === 'ar' ? 'التهيئة كـ Implementor' : 'Implementor Setup'}</h4>
+            <h4>🛠️ ${lang === 'ar' ? 'التهيئة كـ Implementor' : 'Implementor Setup'}</h4>
             <ul class="check-list">${(lang === 'ar' ? s.implAr : s.implEn).map(x => `<li>${x}</li>`).join('')}</ul>
           </div>
         </div>
         <div class="modal-box" style="margin-bottom:14px">
-          <h4>👤 ${lang === 'ar' ? 'المراجعة اليومية كـ End-⁠User & Audit' : 'Daily End-⁠User & Audit Controls'}</h4>
+          <h4>👤 ${lang === 'ar' ? 'المراجعة اليومية كـ End-⁠User & Audit' : 'Daily End-⁠User & Audit Controls'}</h4>
           <ul class="check-list">${(lang === 'ar' ? s.userAr : s.userEn).map(x => `<li>${x}</li>`).join('')}</ul>
         </div>
         <div class="v20-note" style="margin-bottom:16px">📈 <strong>${lang === 'ar' ? 'الأثر المتوقع:' : 'Expected Impact:'}</strong> ${lang === 'ar' ? s.impactAr : s.impactEn}</div>
